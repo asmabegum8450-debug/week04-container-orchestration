@@ -58,6 +58,7 @@ Tool: ChatGPT. Actual request: “here ?do that quickly?” with the attached as
 kubectl delete -f deployment.yaml
 minikube stop
 ```
+<<<<<<< HEAD
 
 ## Actual Deployment Environment
 
@@ -156,3 +157,5 @@ status and the application was deployed.
 - [ ] Verify browser network and console
 - [ ] Document exact AI prompts and code audit correction
 
+=======
+>>>>>>> origin/main
